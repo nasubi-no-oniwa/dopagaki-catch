@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
       - name: いまのルールを取ってくる
         run: |
           curl -fsSL https://raw.githubusercontent.com/nasubi-no-oniwa/furoya-no-onna/main/database.rules.json -o "$RUNNER_TEMP/database.rules.json"
